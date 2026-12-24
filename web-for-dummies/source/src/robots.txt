@@ -1,0 +1,5 @@
+# Halo, kamu robot? Bukan? Kok baca ini?
+# Part 2: 4t10n_0f_
+
+User-agent: *
+Disallow: /ruang-dosen.php
