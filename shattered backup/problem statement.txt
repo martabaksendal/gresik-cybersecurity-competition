@@ -1,0 +1,4 @@
+shattered-backup
+by d3f4ultus3r
+
+Proses backup semalam gagal di tengah jalan dan meninggalkan sebuah arsip terkunci. Salah satu file yang berhasil dipulihkan juga terlihat janggal. Bisakah kamu menyatukan kembali pecahannya dan mengungkap apa yang disembunyikan?
