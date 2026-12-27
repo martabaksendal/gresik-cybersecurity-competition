@@ -1,0 +1,4 @@
+induk
+by d3f4ultus3r
+
+Program ini memeriksa flag-mu. Tapi hati-hati, apa yang kamu ketik belum tentu sama dengan apa yang diperiksa.
