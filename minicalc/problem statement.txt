@@ -1,0 +1,6 @@
+minicalc
+by d3f4ultus3r
+
+Kalkulator sederhana, cuma bisa hitung-hitungan biasa. Atau mungkin ada perintah yang tidak ditulis di menu?
+
+note : jalankan file pakai luajit 2.1
